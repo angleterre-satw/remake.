@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=angleterre-satw&label=splendid%20guests&color=red&style=flat" alt="splendid guests">
+</p>
+
+<p align="center">
   <img src="https://github.com/angleterre-satw/remake./blob/65258592746ae7da1cef434f5be989f040fbfd89/Untitled46_20261218114355.png" width="400">
 </p>
 
